@@ -77,90 +77,48 @@ var sayHello = function () {
 /**
  * Ek Bahut Important Difference
  *
- * Variable hi exist nahi karta:
- *
- * ReferenceError
- *
- * Variable exist karta hai, but function nahi
- * hai aur usse call karte ho:
- *
- * TypeError
- *
+ * Variable hi exist nahi karta: ReferenceError
+ * Variable exist karta hai, but function nahi hai aur usse call karte ho: TypeError
  * Example 1
  */
-
 // test();
-
 /**
- * Output
- *
- * ReferenceError: test is not defined
- *
+ * Output ReferenceError: test is not defined
  * Kyun?
- *
- * test
- *
- * Exist hi nahi karta
+ * test Exist hi nahi karta
  */
-
 
 /**
  * Example 2
  */
-
 var testFunction;
-
 // testFunction();
-
 /**
- * Output
- *
- * TypeError: testFunction is not a function
- *
+ * Output TypeError: testFunction is not a function
  * Kyun?
- *
  * testFunction → undefined
- *
- * Exists
- *
- * Function nahi hai.
+ * Exists Function nahi hai.
  */
 
-
-
 var a = 10;
-
 function test() {
     console.log(a);
-
     function a() {}
-
     console.log(a);
-
     var a = 20;
-
     console.log(a);
 }
-
 test();
-
 /**
  * Is question me hai:
- *
  * Function Hoisting
  * Variable Hoisting
  * Shadowing
  * Execution Context
- *
  * Iska answer guess mat karna.
- *
  * Use ye format:
- *
  * Memory Creation Phase
- *
  * Execution Phase
- *
  * Output
- *
  * WHY?
  */
