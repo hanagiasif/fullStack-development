@@ -95,4 +95,7 @@ node part-01-javascript-basics/call-stack.js
 Complete JavaScript Learning - Day 1 to Day 11
 
 Chapter 1 - JavaScript Fundamentals (Pages 31–182)
+
 ---
+
+[Back to Main Repository](../README.md) | [Next Day - Closures](../day-02-closures/README.md)
